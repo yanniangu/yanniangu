@@ -1,21 +1,18 @@
-### Hi there, I'm Yannian Gu! 👋
+## Hi, I'm Yannian Gu (古延年) 👋
 
-- 🔭 I’m currently working on SJTU
-- 🌱 I’m currently learning Machine Learning
-  
-[![我的 GitHub 数据](https://github-readme-stats.vercel.app/api?username=yanniangu)]()
+I'm a PhD student at **Shanghai Jiao Tong University**. My research focuses on post-training vision-language models and building AI tools for medical imaging.
 
-<!--
-**yanniangu/yanniangu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Selected work
 
-Here are some ideas to get you started:
+- **[EvoSight](https://arxiv.org/abs/2612.10223)** helps visual agents check what they see and learn from the mistakes they catch.
+- **[CURE](https://arxiv.org/abs/2603.19274)** tests how well models find and use medical literature across 500 clinical cases.
+- **[ISRG-CT](https://papers.miccai.org/miccai-2025/0457-Paper1326.html)** turns clicks on a CT scan into a 3D lesion mask and a structured description.
 
-- 🔭 I’m currently working on NWPU
-- 🌱 I’m currently learning Machine Learning
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[More about me and my publications →](https://yanniangu.github.io/)
+
+<details>
+<summary>GitHub stats</summary>
+
+![Yannian Gu's GitHub stats](https://github-readme-stats.vercel.app/api?username=yanniangu)
+
+</details>
